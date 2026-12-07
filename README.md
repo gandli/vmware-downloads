@@ -8,7 +8,7 @@
 
 > **一站式 VMware Workstation Pro & Fusion Pro 免费下载导航**
 
-<sub>_数据抓取时间：2026-11-15 05:53 UTC_</sub>
+<sub>_数据抓取时间：2026-12-07 18:48 UTC_</sub>
 
 ---
 

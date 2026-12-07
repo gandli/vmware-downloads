@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-10-02T16:06:18.651273+00:00",
+  "collected_at": "2026-12-07T18:47:54.831011+00:00",
   "source": "Broadcom Support Portal API (getDownloadableFiles)",
   "method": "playwright async + asyncio.Semaphore",
   "worker_count": 5,
-  "elapsed_sec": 63.3,
+  "elapsed_sec": 49.7,
   "total_entries": 30,
   "total_files": 30,
   "entries": [
