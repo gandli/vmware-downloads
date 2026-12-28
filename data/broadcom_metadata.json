@@ -1,12 +1,62 @@
 {
-  "collected_at": "2026-12-07T18:47:54.831011+00:00",
+  "collected_at": "2026-12-28T15:53:05.713819+00:00",
   "source": "Broadcom Support Portal API (getDownloadableFiles)",
   "method": "playwright async + asyncio.Semaphore",
   "worker_count": 5,
-  "elapsed_sec": 49.7,
-  "total_entries": 30,
-  "total_files": 30,
+  "elapsed_sec": 55.4,
+  "total_entries": 33,
+  "total_files": 33,
   "entries": [
+    {
+      "product": "workstation",
+      "subFamily": "VMware Workstation Pro",
+      "displayGroup": "VMware Workstation Pro 26H2 for Windows",
+      "release": "26H2",
+      "servicePk": "551288",
+      "path": "/group/ecx/productfiles?subFamily=VMware%20Workstation%20Pro&displayGroup=VMware%20Workstation%20Pro%2026H2%20for%20Windows&release=26H2&os=&servicePk=551288&language=EN&freeDownloads=true",
+      "full_url": "https://support.broadcom.com/group/ecx/productfiles?subFamily=VMware%20Workstation%20Pro&displayGroup=VMware%20Workstation%20Pro%2026H2%20for%20Windows&release=26H2&os=&servicePk=551288&language=EN&freeDownloads=true",
+      "files": [
+        {
+          "filename": "VMware-Workstation-Full-26H2-25993741.exe",
+          "size": "266.77 MB",
+          "size_bytes": 279730976,
+          "build": "25993741",
+          "sha256": "4ea3df5b039b0532ad1697c9deca5bb654ab1bde667f521f5ba9b86d62cd66fe",
+          "md5": "2d7e008a91be2e0f6f015fc550c6d84c",
+          "release_date": "Dec 17, 2026",
+          "last_updated": "Dec 14, 2026",
+          "description": "VMware Workstation Pro for Windows",
+          "package": "Regular",
+          "path": "551288/VMware-Workstation-Full-26H2-25993741.exe",
+          "export_control": "SCREENING_REQUIRED"
+        }
+      ]
+    },
+    {
+      "product": "workstation",
+      "subFamily": "VMware Workstation Pro",
+      "displayGroup": "VMware Workstation Pro 26H2  for Linux",
+      "release": "26H2",
+      "servicePk": "551347",
+      "path": "/group/ecx/productfiles?subFamily=VMware%20Workstation%20Pro&displayGroup=VMware%20Workstation%20Pro%2026H2%20%20for%20Linux&release=26H2&os=&servicePk=551347&language=EN&freeDownloads=true",
+      "full_url": "https://support.broadcom.com/group/ecx/productfiles?subFamily=VMware%20Workstation%20Pro&displayGroup=VMware%20Workstation%20Pro%2026H2%20%20for%20Linux&release=26H2&os=&servicePk=551347&language=EN&freeDownloads=true",
+      "files": [
+        {
+          "filename": "VMware-Workstation-Full-26H2-25993741.x86_64.bundle",
+          "size": "370.49 MB",
+          "size_bytes": 388486869,
+          "build": "25993741",
+          "sha256": "9844de84d27ba874d777fe8965037cb3a88326ec48c6b0abf992370b3bd2dbb2",
+          "md5": "44b565777a64128e6716cb08b64f612f",
+          "release_date": "Dec 17, 2026",
+          "last_updated": "Dec 14, 2026",
+          "description": "VMware Workstation Pro for Linux",
+          "package": "Regular",
+          "path": "551347/VMware-Workstation-Full-26H2-25993741.x86_64.bundle",
+          "export_control": "SCREENING_REQUIRED"
+        }
+      ]
+    },
     {
       "product": "workstation",
       "subFamily": "VMware Workstation Pro",
@@ -503,6 +553,31 @@
           "description": "VMware Workstation Pro for Linux",
           "package": "Regular",
           "path": "520449/VMware-Workstation-Full-17.5.2-23775571.x86_64.bundle",
+          "export_control": "SCREENING_REQUIRED"
+        }
+      ]
+    },
+    {
+      "product": "fusion",
+      "subFamily": "VMware Fusion",
+      "displayGroup": "VMware Fusion 26H2",
+      "release": "26H2",
+      "servicePk": "551285",
+      "path": "/group/ecx/productfiles?subFamily=VMware%20Fusion&displayGroup=VMware%20Fusion%2026H2&release=26H2&os=&servicePk=551285&language=EN&freeDownloads=true",
+      "full_url": "https://support.broadcom.com/group/ecx/productfiles?subFamily=VMware%20Fusion&displayGroup=VMware%20Fusion%2026H2&release=26H2&os=&servicePk=551285&language=EN&freeDownloads=true",
+      "files": [
+        {
+          "filename": "VMware-Fusion-26H2-25993742_universal.dmg",
+          "size": "532.91 MB",
+          "size_bytes": 558798537,
+          "build": "25993742",
+          "sha256": "39de2d6d9cc20e5707553dded6c36dfed9b8984e5bc0bbaa2e2ae872560b0934",
+          "md5": "70d6aaa4484dc7cb199593d908e5ec87",
+          "release_date": "Dec 17, 2026",
+          "last_updated": "Dec 14, 2026",
+          "description": "VMware Fusion (for Intel-based and Apple silicon Macs)",
+          "package": "Regular",
+          "path": "551285/VMware-Fusion-26H2-25993742_universal.dmg",
           "export_control": "SCREENING_REQUIRED"
         }
       ]

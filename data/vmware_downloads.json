@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-21T14:36:27.970276+00:00",
+  "collected_at": "2026-12-28T15:54:01.597124+00:00",
   "source": {
     "primary": {
       "broadcom": "https://support.broadcom.com/group/ecx/productdownloads",
@@ -11,37 +11,38 @@
     }
   },
   "stats": {
-    "broadcom+archive": 30,
+    "broadcom+archive": 33,
     "broadcom-only": 0,
     "md5_mismatch": 0
   },
   "workstation_pro": [
     {
+      "version": "26H2",
+      "build": "25993741",
+      "date": "2026-12-17",
+      "last_updated": "2026-12-14",
       "downloads": {
         "windows": {
           "filename": "VMware-Workstation-Full-26H2-25993741.exe",
-          "url": "https://archive.org/download/vmwareworkstationarchive/26H2/VMware-Workstation-Full-26H2-25993741.exe",
           "size": "266.77 MB",
-          "size_bytes": 279730976,
+          "sha256": "4ea3df5b039b0532ad1697c9deca5bb654ab1bde667f521f5ba9b86d62cd66fe",
           "md5": "2d7e008a91be2e0f6f015fc550c6d84c",
+          "broadcom_url": "https://support.broadcom.com/group/ecx/productfiles?subFamily=VMware+Workstation+Pro&displayGroup=VMware+Workstation+Pro+26H2+for+Windows&release=26H2&os=&servicePk=551288&language=EN&freeDownloads=true",
+          "url": "https://archive.org/download/vmwareworkstationarchive/26H2/VMware-Workstation-Full-26H2-25993741.exe",
           "sha1": "509d8f7bc686b9377dd9fddb0eda6eedc5479816",
-          "sha256": "",
-          "sha256_verified": false
+          "source": "broadcom+archive"
         },
         "linux": {
           "filename": "VMware-Workstation-Full-26H2-25993741.x86_64.bundle",
-          "url": "https://archive.org/download/vmwareworkstationarchive/Linux/26H2/VMware-Workstation-Full-26H2-25993741.x86_64.bundle",
           "size": "370.49 MB",
-          "size_bytes": 388486869,
+          "sha256": "9844de84d27ba874d777fe8965037cb3a88326ec48c6b0abf992370b3bd2dbb2",
           "md5": "44b565777a64128e6716cb08b64f612f",
+          "broadcom_url": "https://support.broadcom.com/group/ecx/productfiles?subFamily=VMware+Workstation+Pro&displayGroup=VMware+Workstation+Pro+26H2++for+Linux&release=26H2&os=&servicePk=551347&language=EN&freeDownloads=true",
+          "url": "https://archive.org/download/vmwareworkstationarchive/Linux/26H2/VMware-Workstation-Full-26H2-25993741.x86_64.bundle",
           "sha1": "e199e78416a7b2e4d4b244488e55eea97d3a62dc",
-          "sha256": "",
-          "sha256_verified": false
+          "source": "broadcom+archive"
         }
-      },
-      "source": "archive.org",
-      "version": "26H2",
-      "build": "25993741"
+      }
     },
     {
       "version": "26H1u1",
@@ -2349,21 +2350,22 @@
   ],
   "fusion_pro": [
     {
+      "version": "26H2",
+      "build": "25993742",
+      "date": "2026-12-17",
+      "last_updated": "2026-12-14",
       "downloads": {
         "macos": {
           "filename": "VMware-Fusion-26H2-25993742_universal.dmg",
-          "url": "https://archive.org/download/vmwareworkstationarchive/Fusion/26H2/VMware-Fusion-26H2-25993742_universal.dmg",
           "size": "532.91 MB",
-          "size_bytes": 558798537,
+          "sha256": "39de2d6d9cc20e5707553dded6c36dfed9b8984e5bc0bbaa2e2ae872560b0934",
           "md5": "70d6aaa4484dc7cb199593d908e5ec87",
+          "broadcom_url": "https://support.broadcom.com/group/ecx/productfiles?subFamily=VMware+Fusion&displayGroup=VMware+Fusion+26H2&release=26H2&os=&servicePk=551285&language=EN&freeDownloads=true",
+          "url": "https://archive.org/download/vmwareworkstationarchive/Fusion/26H2/VMware-Fusion-26H2-25993742_universal.dmg",
           "sha1": "c60c25b831dfb0d952f3697312eca828b477900f",
-          "sha256": "",
-          "sha256_verified": false
+          "source": "broadcom+archive"
         }
-      },
-      "source": "archive.org",
-      "version": "26H2",
-      "build": "25993742"
+      }
     },
     {
       "version": "26H1u1",

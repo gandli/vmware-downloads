@@ -1,6 +1,6 @@
 # <img src="./assets/readme/vmware-icon.svg" width="28" height="28" align="middle" alt=""> VMware Workstation & Fusion 下载中心
 
-![Workstation](https://img.shields.io/badge/Workstation%20Pro-130%20versions-0071c5?style=flat-square&logo=vmware) ![Fusion](https://img.shields.io/badge/Fusion%20Pro-56%20versions-0071c5?style=flat-square&logo=vmware) ![Last Updated](https://img.shields.io/badge/updated-2026--12--21-brightgreen?style=flat-square) [![code license](https://img.shields.io/badge/code-MIT-blue?style=flat-square)](./LICENSE) [![VMware](https://img.shields.io/badge/VMware-Broadcom%20EULA-0071c5?style=flat-square&logo=vmware)](https://www.broadcom.com/company/legal/licensing)
+![Workstation](https://img.shields.io/badge/Workstation%20Pro-130%20versions-0071c5?style=flat-square&logo=vmware) ![Fusion](https://img.shields.io/badge/Fusion%20Pro-56%20versions-0071c5?style=flat-square&logo=vmware) ![Last Updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen?style=flat-square) [![code license](https://img.shields.io/badge/code-MIT-blue?style=flat-square)](./LICENSE) [![VMware](https://img.shields.io/badge/VMware-Broadcom%20EULA-0071c5?style=flat-square&logo=vmware)](https://www.broadcom.com/company/legal/licensing)
 
 <p align="center">
   <img src="./assets/readme/hero.svg" width="100%" alt="VMware Workstation &amp; Fusion 下载中心：128 个历史版本、54 个 Fusion 版本，Broadcom 官方 SHA256 校验 + archive.org 免费镜像，每月自动更新">
@@ -8,7 +8,7 @@
 
 > **一站式 VMware Workstation Pro & Fusion Pro 免费下载导航**
 
-<sub>_数据抓取时间：2026-12-21 14:36 UTC_</sub>
+<sub>_数据抓取时间：2026-12-28 15:54 UTC_</sub>
 
 ---
 
@@ -26,16 +26,16 @@
 
 ### 🪟 VMware Workstation Pro
 
-**26H2** · Build `25993741` · 发布于 **—**
+**26H2** · Build `25993741` · 发布于 **2026-12-17**
 
-- **Windows** — [VMware-Workstation-Full-26H2-25993741.exe](https://archive.org/download/vmwareworkstationarchive/26H2/VMware-Workstation-Full-26H2-25993741.exe) (266.77 MB · SHA1 `509d8f7bc686…`)
-- **Linux** — [VMware-Workstation-Full-26H2-25993741.x86_64.bundle](https://archive.org/download/vmwareworkstationarchive/Linux/26H2/VMware-Workstation-Full-26H2-25993741.x86_64.bundle) (370.49 MB · SHA1 `e199e78416a7…`)
+- **Windows** — [VMware-Workstation-Full-26H2-25993741.exe](https://archive.org/download/vmwareworkstationarchive/26H2/VMware-Workstation-Full-26H2-25993741.exe) (266.77 MB · SHA256 `4ea3df5b039b0532…`)
+- **Linux** — [VMware-Workstation-Full-26H2-25993741.x86_64.bundle](https://archive.org/download/vmwareworkstationarchive/Linux/26H2/VMware-Workstation-Full-26H2-25993741.x86_64.bundle) (370.49 MB · SHA256 `9844de84d27ba874…`)
 
 ### 🍎 VMware Fusion Pro
 
-**26H2** · Build `25993742` · 发布于 **—**
+**26H2** · Build `25993742` · 发布于 **2026-12-17**
 
-- **macOS** — [VMware-Fusion-26H2-25993742_universal.dmg](https://archive.org/download/vmwareworkstationarchive/Fusion/26H2/VMware-Fusion-26H2-25993742_universal.dmg) (532.91 MB · SHA1 `c60c25b831df…`)
+- **macOS** — [VMware-Fusion-26H2-25993742_universal.dmg](https://archive.org/download/vmwareworkstationarchive/Fusion/26H2/VMware-Fusion-26H2-25993742_universal.dmg) (532.91 MB · SHA256 `39de2d6d9cc20e57…`)
 
 ## 🔐 校验完整性
 
@@ -97,7 +97,7 @@ VMware-workstation-full-17.6.4-24832109.exe: OK
 
 | 版本 | Build | 发布日期 | Windows | Linux | SHA256 | 来源 |
 |:-----|:------|:---------|:--------|:------|:-------|:---:|
-| 26H2 | `25993741` | — | [下载](https://archive.org/download/vmwareworkstationarchive/26H2/VMware-Workstation-Full-26H2-25993741.exe) (266.77 MB) | [下载](https://archive.org/download/vmwareworkstationarchive/Linux/26H2/VMware-Workstation-Full-26H2-25993741.x86_64.bundle) (370.49 MB) | Win SHA1 `509d8f7bc686…` <details><summary>full</summary><code>509d8f7bc686b9377dd9fddb0eda6eedc5479816</code></details><br>Linux SHA1 `e199e78416a7…` <details><summary>full</summary><code>e199e78416a7b2e4d4b244488e55eea97d3a62dc</code></details> | 📼 |
+| 26H2 | `25993741` | 2026-12-17 | [下载](https://archive.org/download/vmwareworkstationarchive/26H2/VMware-Workstation-Full-26H2-25993741.exe) (266.77 MB) | [下载](https://archive.org/download/vmwareworkstationarchive/Linux/26H2/VMware-Workstation-Full-26H2-25993741.x86_64.bundle) (370.49 MB) | Win SHA256 `4ea3df5b039b0532…` <details><summary>full</summary><code>4ea3df5b039b0532ad1697c9deca5bb654ab1bde667f521f5ba9b86d62cd66fe</code></details><br>Linux SHA256 `9844de84d27ba874…` <details><summary>full</summary><code>9844de84d27ba874d777fe8965037cb3a88326ec48c6b0abf992370b3bd2dbb2</code></details> | ✅ |
 | 26H1u1 | `25688693` | 2026-09-03 | [下载](https://archive.org/download/vmwareworkstationarchive/26H1/VMware-Workstation-Full-26H1u1-25688693.exe) (267.61 MB) | [下载](https://archive.org/download/vmwareworkstationarchive/Linux/26H1/VMware-Workstation-Full-26H1u1-25688693.x86_64.bundle) (349.83 MB) | Win SHA256 `3d775c3c2153600e…` <details><summary>full</summary><code>3d775c3c2153600eef4642f95d519a514ba7e861400bda2598352bff792db473</code></details><br>Linux SHA256 `da823c853cc7e57b…` <details><summary>full</summary><code>da823c853cc7e57be7b9b070c8aed20fe9d75fd519ae6f175ab1dafc7283002e</code></details> | ✅ |
 | 26H1 | `25388281` | 2026-05-14 | [下载](https://archive.org/download/vmwareworkstationarchive/26H1/VMware-Workstation-Full-26H1-25388281.exe) (274.34 MB) | [下载](https://archive.org/download/vmwareworkstationarchive/Linux/26H1/VMware-Workstation-Full-26H1-25388281.x86_64.bundle) (325.03 MB) | Win SHA256 `a0ef9087607d9cad…` <details><summary>full</summary><code>a0ef9087607d9cad20b08139e73e41242e044ad5bd8cee141d3bad314586737f</code></details><br>Linux SHA256 `3f6d2501e654dbc7…` <details><summary>full</summary><code>3f6d2501e654dbc7701a8290ff6ffcfba6c5444cd5f35f4933cd08c9499f6d84</code></details> | ✅ |
 | 25H2u1 | `25219725` | 2026-02-26 | [下载](https://archive.org/download/vmwareworkstationarchive/25H2/VMware-Workstation-Full-25H2u1-25219725.exe) (278.31 MB) | [下载](https://archive.org/download/vmwareworkstationarchive/Linux/25H2/VMware-Workstation-Full-25H2u1-25219725.x86_64.bundle) (296.22 MB) | Win SHA256 `b592c47756d47c93…` <details><summary>full</summary><code>b592c47756d47c932a3ce2c2b83ad3af1fa23ccc1dd1d3166a51bcc1d2bd58e0</code></details><br>Linux SHA256 `721aa93c4ebcaa51…` <details><summary>full</summary><code>721aa93c4ebcaa51ac6db75ed97c7a4db10aa88110446890db1e40bfafc7566a</code></details> | ✅ |
@@ -235,7 +235,7 @@ VMware-workstation-full-17.6.4-24832109.exe: OK
 
 | 版本 | Build | 发布日期 | macOS | SHA256 | 来源 |
 |:-----|:------|:---------|:------|:-------|:---:|
-| 26H2 | `25993742` | — | [下载](https://archive.org/download/vmwareworkstationarchive/Fusion/26H2/VMware-Fusion-26H2-25993742_universal.dmg) (532.91 MB) | SHA1 `c60c25b831df…` <details><summary>full</summary><code>c60c25b831dfb0d952f3697312eca828b477900f</code></details> | 📼 |
+| 26H2 | `25993742` | 2026-12-17 | [下载](https://archive.org/download/vmwareworkstationarchive/Fusion/26H2/VMware-Fusion-26H2-25993742_universal.dmg) (532.91 MB) | SHA256 `39de2d6d9cc20e57…` <details><summary>full</summary><code>39de2d6d9cc20e5707553dded6c36dfed9b8984e5bc0bbaa2e2ae872560b0934</code></details> | ✅ |
 | 26H1u1 | `25689522` | 2026-09-03 | [下载](https://archive.org/download/vmwareworkstationarchive/Fusion/26H1/VMware-Fusion-26H1u1-25689522_universal.dmg) (497.25 MB) | SHA256 `df1911f8de651818…` <details><summary>full</summary><code>df1911f8de651818a43c20ca1054403da7e39534f15a2e0e0f9d41ffcf728ab8</code></details> | ✅ |
 | 26H1 | `25388279` | 2026-05-14 | [下载](https://archive.org/download/vmwareworkstationarchive/Fusion/26H1/VMware-Fusion-26H1-25388279_universal.dmg) (480.71 MB) | SHA256 `c1d373aa21be2567…` <details><summary>full</summary><code>c1d373aa21be25674e3ecc518819e255785dea9d456d8747bcb0a2a59244bdf6</code></details> | ✅ |
 | 25H2u1 | `25219963` | 2026-02-26 | [下载](https://archive.org/download/vmwareworkstationarchive/Fusion/25H2/VMware-Fusion-25H2u1-25219963_universal.dmg) (484.82 MB) | SHA256 `bfe88fe1653e50aa…` <details><summary>full</summary><code>bfe88fe1653e50aafcaf3fce5eacb4c491d40ae5d43a5199c991caebb04b98d0</code></details> | ✅ |
